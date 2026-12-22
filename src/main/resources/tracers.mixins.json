@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "pl.tracers.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["WorldRendererMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

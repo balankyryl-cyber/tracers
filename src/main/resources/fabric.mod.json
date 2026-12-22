@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "tracers",
+  "version": "1.1.0",
+  "name": "Tracers",
+  "description": "Szkielet, linie i panel z ekwipunkiem nad graczami.",
+  "environment": "client",
+  "mixins": ["tracers.mixins.json"],
+  "entrypoints": { "client": ["pl.tracers.TracersMod"] },
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11", "fabric-api": "*", "java": ">=21" }
+}
